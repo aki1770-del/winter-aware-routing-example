@@ -1,0 +1,25 @@
+name: winter_aware_routing_example
+description: >-
+  Worked example — composing routing_client_dart + condition_aggregator_jma
+  + route_condition_forecast for winter-aware navigation. Demonstrates the
+  composition pattern; not a published pub.dev package.
+version: 0.1.0
+publish_to: none
+repository: https://github.com/aki1770-del/winter-aware-routing-example
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  routing_client_dart: ^1.0.8
+  condition_aggregator: ^0.0.3
+  condition_aggregator_jma: ^0.1.1
+  route_condition_forecast: ^0.1.0
+  routing_engine: ^0.3.0
+  driving_weather: ^0.3.0
+  fleet_hazard: ^0.3.0
+  latlong2: ^0.9.1
+
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^5.1.1
